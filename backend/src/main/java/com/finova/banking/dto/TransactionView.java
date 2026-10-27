@@ -1,0 +1,3 @@
+package com.finova.banking.dto;
+import java.math.BigDecimal;import java.time.Instant;import com.finova.banking.model.BankTransaction;
+public record TransactionView(String id,String referenceNumber,String type,String sourceAccountNumber,String destinationAccountNumber,BigDecimal amount,String currency,String status,String description,Instant createdAt){public static TransactionView from(BankTransaction t){return new TransactionView(t.getId(),t.getReferenceNumber(),t.getType(),t.getSourceAccountNumber(),t.getDestinationAccountNumber(),t.getAmount(),t.getCurrency(),t.getStatus(),t.getDescription(),t.getCreatedAt());}}

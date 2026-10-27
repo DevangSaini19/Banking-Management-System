@@ -1,0 +1,39 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Node.js / React frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Java / Spring Boot / Maven
+backend/target/
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Local databases and backups
+data/
+finova-mongo-data/
+mongodb-data/
+mongo-data/
+dump/
+*.bson
+*.wt

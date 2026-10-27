@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: finova-banking
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27018/finova_banking?replicaSet=rs0}
+      auto-index-creation: true
+server:
+  port: ${SERVER_PORT:8080}
+finova:
+  frontend-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

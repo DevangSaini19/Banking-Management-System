@@ -1,0 +1,3 @@
+package com.finova.banking.repository;
+import java.util.*; import org.springframework.data.mongodb.repository.MongoRepository; import com.finova.banking.model.BankTransaction;
+public interface TransactionRepository extends MongoRepository<BankTransaction,String>{ Optional<BankTransaction> findByReferenceNumber(String reference); Optional<BankTransaction> findByIdempotencyKey(String key); List<BankTransaction> findTop10ByOrderByCreatedAtDesc(); List<BankTransaction> findBySourceAccountNumberOrDestinationAccountNumberOrderByCreatedAtDesc(String source,String destination); long countByTypeAndStatus(String type,String status); }
